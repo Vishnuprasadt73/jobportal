@@ -1,0 +1,9 @@
+
+body { background: #0b1020; color: #e8ebf5; }
+.navbar { background: #151a30 !important; }
+.card, .list-group-item, .alert { background: #1d2442; color: #e8ebf5; border-color: #2a335c; }
+.form-control, .form-select { background: #11162b; color: #e8ebf5; border-color: #2a335c; }
+.btn-primary { background: #5b6cff; border-color: #5b6cff; }
+.btn-outline-secondary, .btn-outline-danger, .btn-outline-light { border-color: #5b6cff; color: #e8ebf5; }
+a { color: #9fb1ff; }
+.text-muted { color: #b8c0e0 !important; }
